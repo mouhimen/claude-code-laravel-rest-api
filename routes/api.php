@@ -1,0 +1,13 @@
+<?php
+
+use App\Http\Controllers\Api\TokenController;
+use App\Http\Controllers\AssetController;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
+
+Route::post('/tokens', [TokenController::class, 'store'])->middleware('throttle:6,1');
+
+Route::middleware('auth:sanctum')->group(function () {
+    Route::get('/user', fn (Request $request) => $request->user());
+    Route::apiResource('assets', AssetController::class);
+});
