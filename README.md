@@ -2,7 +2,7 @@
 
 The finished sample app from **Claude Code + Laravel: Build a REST API with AI**, Episode 9 of my free course *Mastering Claude & Claude Code*.
 
-- 🎬 Watch the video: [VIDEO LINK HERE]
+- 🎬 Watch the video: https://youtu.be/pWmJWxfwDQE
 - 📖 Read the written guide: https://mouhimen.dev/claude-code-laravel-rest-api/
 - ▶ Full course playlist: https://www.youtube.com/playlist?list=PLWt9MUzffNm8
 
@@ -119,7 +119,7 @@ Plan one resource at a time (Shift+Tab until it says plan mode), read every diff
 ## Learn more
 
 - 🎓 Courses: https://learn.mouhimen.dev
-- Building an API by hand first: https://mouhimen.dev/laravel-api-tutorial-for-beginners/
+- Building an API by hand first: https://youtu.be/lCYEYcSkkNo (video) and https://mouhimen.dev/laravel-api-tutorial-for-beginners/ (guide)
 - YouTube: Take Away Supports
 
 ## License
